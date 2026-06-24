@@ -1,0 +1,23 @@
+# Raw / intermediate sequencing data (too large for GitHub)
+data/raw/
+data/merged/
+data/trimmed/
+
+# Reference genome, annotation, and HISAT2 index (too large)
+reference/genome/
+reference/index/
+reference/annotation/
+
+# Aligned BAM files (too large)
+results/alignment/*.bam
+results/alignment/*.bam.bai
+
+# FastQC raw zip/html (optional: keep MultiQC summary only)
+results/qc/fastqc/*.zip
+
+# OS / editor junk
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/
+*.log

@@ -1,0 +1,33 @@
+# R packages required for this RNA-seq analysis pipeline
+# Install via BiocManager / install.packages as appropriate
+
+# Core differential expression
+DESeq2
+apeglm
+
+# Annotation
+org.Hs.eg.db
+AnnotationDbi
+clusterProfiler
+
+# Visualization
+ggplot2
+pheatmap
+EnhancedVolcano
+RColorBrewer
+
+# Data handling
+data.table
+dplyr
+tidyverse
+readr
+
+# ---------------------------------------------
+# Command-line / bioinformatics tools (non-R)
+# ---------------------------------------------
+# sra-tools          (prefetch, fasterq-dump)
+# fastqc
+# multiqc
+# hisat2
+# samtools
+# subread            (featureCounts)

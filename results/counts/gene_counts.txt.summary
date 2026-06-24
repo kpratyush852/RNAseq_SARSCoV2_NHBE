@@ -1,0 +1,15 @@
+Status	../results/alignment/CoV_1.sorted.bam	../results/alignment/CoV_2.sorted.bam	../results/alignment/CoV_3.sorted.bam	../results/alignment/NHBE_Mock_1.sorted.bam	../results/alignment/NHBE_Mock_2.sorted.bam	../results/alignment/NHBE_Mock_3.sorted.bam
+Assigned	11486178	11599745	33650508	12979537	12302231	18345909
+Unassigned_Unmapped	496172	455846	1524838	627804	595649	871429
+Unassigned_Read_Type	0	0	0	0	0	0
+Unassigned_Singleton	0	0	0	0	0	0
+Unassigned_MappingQuality	0	0	0	0	0	0
+Unassigned_Chimera	0	0	0	0	0	0
+Unassigned_FragmentLength	0	0	0	0	0	0
+Unassigned_Duplicate	0	0	0	0	0	0
+Unassigned_MultiMapping	2500316	2479603	7343610	2831851	2847268	4482387
+Unassigned_Secondary	0	0	0	0	0	0
+Unassigned_NonSplit	0	0	0	0	0	0
+Unassigned_NoFeatures	587722	617985	1801874	643449	759448	1083256
+Unassigned_Overlapping_Length	0	0	0	0	0	0
+Unassigned_Ambiguity	1593765	1558513	4609119	1749501	1659769	2425780
