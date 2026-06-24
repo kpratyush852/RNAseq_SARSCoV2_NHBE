@@ -132,13 +132,19 @@ bash scripts/bash_scripts/mutliqc.sh
 # 3. Merge technical replicates
 bash scripts/bash_scripts/03_merge.sh
 
-# 4. Align to GRCh38
+# 4. Genome Indexing 
+hisat2-build \
+  reference/genome/GRCh38_full_analysis_set_plus_decoy_hla.fa \
+  reference/index/grch38_index \
+  > logs/hisat2_index.log 2>&1
+
+# 5. Align to GRCh38
 bash scripts/bash_scripts/04_alignment.sh
 
-# 5. Generate gene-level counts
+# 6. Generate gene-level counts
 bash scripts/bash_scripts/05_feature_counts.sh
 
-# 6. Differential expression & functional enrichment (R)
+# 7. Differential expression & functional enrichment (R)
 Rscript scripts/R_scripts/01_Prepare_count_matrix.R
 Rscript scripts/R_scripts/02_deg_analysis.R
 Rscript scripts/R_scripts/03_annotation.R

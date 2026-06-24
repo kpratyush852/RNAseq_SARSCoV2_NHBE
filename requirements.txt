@@ -1,3 +1,11 @@
+# Command-line / bioinformatics tools (non-R)
+sra-tools          (prefetch, fasterq-dump)
+fastqc
+multiqc
+hisat2
+samtools
+subread            (featureCounts)
+
 # R packages required for this RNA-seq analysis pipeline
 # Install via BiocManager / install.packages as appropriate
 
@@ -21,13 +29,3 @@ data.table
 dplyr
 tidyverse
 readr
-
-# ---------------------------------------------
-# Command-line / bioinformatics tools (non-R)
-# ---------------------------------------------
-# sra-tools          (prefetch, fasterq-dump)
-# fastqc
-# multiqc
-# hisat2
-# samtools
-# subread            (featureCounts)

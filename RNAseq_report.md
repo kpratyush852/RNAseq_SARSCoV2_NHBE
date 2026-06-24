@@ -24,6 +24,7 @@ To characterize the host transcriptional response of Normal Human Bronchial Epit
 | Download | SRA Toolkit | `prefetch` + `fasterq-dump` |
 | Quality control | FastQC + MultiQC | per-run and aggregated reports |
 | Merging | — | technical replicates merged into one FASTQ per biological sample |
+| Genome indexing | HISAT-build | GRCh38 reference genome indexed before alignment |
 | Alignment | HISAT2 | reference: GRCh38 full analysis set |
 | Quantification | featureCounts | gene-level, Gencode v50 basic annotation |
 | Filtering | — | genes with rowSums(counts) < 10 removed |
